@@ -5445,7 +5445,8 @@
   "2026-11-25": 37,
   "2026-11-26": 29,
   "2026-11-27": 3,
-  "2026-11-28": 0
+  "2026-11-28": 0,
+  "2026-11-29": 0
  },
  "contributions_all_time": 2652,
  "contributions_last_year": 1711,
@@ -5453,7 +5454,7 @@
  "login": "lucasbittar",
  "prs_merged": 97,
  "public_repos": 27,
- "streak_current": 5,
+ "streak_current": 0,
  "streak_longest": 15,
  "years": [
   2012,
